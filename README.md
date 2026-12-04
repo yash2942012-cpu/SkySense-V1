@@ -3,6 +3,8 @@
 
 The OSHWLab Link - [SkySense V1](https://oshwlab.com/yash2942012/project_reewiaby)
 
+<img width="1670" height="941" alt="image" src="https://github.com/user-attachments/assets/b360a75d-ac48-4351-8b89-e2a1652889c6" />
+
 ## Features
 
 - **ESP32-C3 Microcontroller** — Processing, communication, and programmable functionality.
@@ -57,9 +59,9 @@ The communication protocol and sensor-processing firmware are still under develo
 
 ### PCB Preview
 
-<img width="810" height="685" alt="image" src="https://github.com/user-attachments/assets/6b5b6afb-c084-4c05-b131-436e79068d13" />
+<img width="853" height="675" alt="image" src="https://github.com/user-attachments/assets/d54f862c-6f40-42f9-a72b-caf0570db1cb" />
 
-<img width="882" height="664" alt="image" src="https://github.com/user-attachments/assets/b66a3b77-ac4d-425e-81e5-f77b707d0137" />
+<img width="983" height="712" alt="image" src="https://github.com/user-attachments/assets/e13f104d-dfd2-4b9b-aae4-7d12e9f723ef" />
 
 ### Schematic
 
@@ -67,15 +69,15 @@ The communication protocol and sensor-processing firmware are still under develo
 
 ### PCB Layout
 
-<img width="787" height="682" alt="image" src="https://github.com/user-attachments/assets/76826687-0f06-4cd0-99a1-a68d2784eb0f" />
+<img width="972" height="747" alt="image" src="https://github.com/user-attachments/assets/1f178acd-ed57-482a-8c4c-6b9403a0d7cd" />
 
 #### Top Layer 
 
-<img width="897" height="747" alt="image" src="https://github.com/user-attachments/assets/e1fbeb42-2df2-45ef-9484-8a400404e266" />
+<img width="940" height="748" alt="image" src="https://github.com/user-attachments/assets/82cbee83-7fe9-4f22-b7ae-59d24378ce1e" />
 
 #### Bottom Layer
 
-<img width="907" height="750" alt="image" src="https://github.com/user-attachments/assets/7ef63150-5388-47d6-a5fc-7c09bd838bb7" />
+<img width="928" height="745" alt="image" src="https://github.com/user-attachments/assets/797a713b-e52f-4cee-9d0f-36cee8056e0d" />
 
 ## BOM
 
@@ -101,7 +103,7 @@ The communication protocol and sensor-processing firmware are still under develo
 | TYPE-C-31-M-12 | 1 | 0.189 | C165948 | [Link](https://item.szlcsc.com/datasheet/TYPE-C-31-M-12/177331.html?spm=sc.gbn.xds.a___sc.gbn.hd.ss&lcsc_vid=RgMNUVYEQARbV1xTElVcVwIAFFBXVwBfEQdfX1UCRAcxVlNTQFBcUlFXT1hYVTsOAxUeFF5JWA0NAgAHWQIASA%3D%3D) |
 
 #### JLCPCB Cart screenshot 
-<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/701b1e9f-cda3-4056-aa86-5467ea0fe732" />
+
 
 
 
