@@ -104,6 +104,7 @@ The communication protocol and sensor-processing firmware are still under develo
 
 #### JLCPCB Cart screenshot 
 
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/7e9b26bd-3b50-4b1a-b7fb-f65dcc8ccfb9" />
 
 
 
